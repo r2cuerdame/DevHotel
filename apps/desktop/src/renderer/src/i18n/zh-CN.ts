@@ -1,10 +1,12 @@
 import type { Translation } from './index'
 import { hotelServicesCommon } from './hotelServicesCommon'
 import { pairingCommon } from './pairingCommon'
+import { windowsCommon } from './windowsCommon'
 
 export const zhCN: Translation = {
   ...hotelServicesCommon,
   ...pairingCommon,
+  ...windowsCommon,
   'common.cancel': '取消',
   'common.back': '返回',
   'common.close': '关闭',
@@ -284,7 +286,6 @@ export const zhCN: Translation = {
   // Android rooms · services · viewport · host footprint
   'wizard.sourceWindows': 'Windows 应用',
  'wizard.sourceWindowsHint': '已在路线图上 — Android 之后',
-  'windows.roomHint': 'A Room-owned linked clone of your VMware Windows VM',
   'windows.setupRequiredCard': '需要设置 VMware Workstation',
   'windows.setupTitle': '设置 VMware Workstation Pro',
   'windows.detecting': '正在检查 VMware Workstation…',
@@ -300,31 +301,6 @@ export const zhCN: Translation = {
   'windows.relaunch': '重新启动 DevHotel',
   'windows.relaunching': '正在重新启动…',
   'windows.detectedReady': 'VMware Workstation 已就绪。',
-  'windows.template': 'Base VMware VM',
-  'windows.noTemplate': 'Choose a powered-off .vmx file',
-  'windows.chooseTemplate': 'Choose .vmx…',
-  'windows.changeTemplate': 'Change…',
-  'windows.snapshot': 'Clean snapshot',
-  'windows.noSnapshots': 'This VM has no snapshots. Create a clean powered-off snapshot in VMware, then choose the VM again.',
-  'windows.linkedCloneHint': 'DevHotel creates a separate linked clone; the base VM and snapshot stay unchanged.',
-  'windows.offlineHint': 'The Room has no network adapters. Host and external network access are disabled in this MVP.',
-  'windows.guestAgentLater': 'Guest-agent command and file access is not available yet; this MVP opens the Room in VMware.',
-  'windows.projectPlaceholder': 'Windows project name',
-  'windows.review': 'Review Room',
-  'windows.isolation': 'Room boundary',
-  'windows.linkedCloneOffline': 'Linked clone · Offline network',
-  'windows.noPreview': 'Windows Rooms do not have an embedded preview. Open this Room in VMware to use its desktop.',
-  'windows.openVmware': 'Open in VMware',
-  'windows.pill': 'Windows · VMware',
-  'windows.vmwareRoom': 'VMware Windows Room',
-  'windows.resetMenu': 'Clean reset…',
-  'windows.resetTitle': 'Clean reset Windows Room',
-  'windows.resetRule': 'Deletes this Room clone and all changes inside it, then creates a clean linked clone from the selected baseline snapshot. The base VM is not changed.',
-  'windows.cleanBaseline': 'Clean baseline',
-  'windows.linkedCloneRecreate': 'Recreate this Room from its template snapshot',
-  'windows.resetSubmit': 'Delete and recreate',
-  'windows.resetting': 'Recreating Room…',
-  'windows.resetDone': 'Windows Room recreated from its clean baseline',
   'android.buildApk': '构建 APK',
   'android.building': '构建中…',
   'android.buildCommand': '构建命令',
